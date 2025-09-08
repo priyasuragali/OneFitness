@@ -1,0 +1,100 @@
+[
+    {
+        "id": 1,
+        "name": "Treadmill",
+        "description": "High-quality running treadmill",
+        "price": 999.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Dumbbells Set",
+        "description": "Adjustable dumbbells up to 50lbs",
+        "price": 199.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Treadmill",
+        "description": "High-quality running treadmill",
+        "price": 999.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Dumbbells Set",
+        "description": "Adjustable dumbbells up to 50lbs",
+        "price": 199.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Treadmill",
+        "description": "High-quality running treadmill",
+        "price": 999.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Dumbbells Set",
+        "description": "Adjustable dumbbells up to 50lbs",
+        "price": 199.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 15,
+        "name": "Treadmill",
+        "description": "High-quality running treadmill",
+        "price": 999.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 16,
+        "name": "Dumbbells Set",
+        "description": "Adjustable dumbbells up to 50lbs",
+        "price": 199.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 17,
+        "name": "Treadmill",
+        "description": "High-quality running treadmill",
+        "price": 999.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 18,
+        "name": "Dumbbells Set",
+        "description": "Adjustable dumbbells up to 50lbs",
+        "price": 199.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 19,
+        "name": "Treadmill",
+        "description": "High-quality running treadmill",
+        "price": 999.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 20,
+        "name": "Dumbbells Set",
+        "description": "Adjustable dumbbells up to 50lbs",
+        "price": 199.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 21,
+        "name": "Treadmill",
+        "description": "High-quality running treadmill",
+        "price": 999.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    },
+    {
+        "id": 22,
+        "name": "Dumbbells Set",
+        "description": "Adjustable dumbbells up to 50lbs",
+        "price": 199.99,
+        "imageUrl": "http://localhost:8080/assets/gym-img.jpg"
+    }
+]

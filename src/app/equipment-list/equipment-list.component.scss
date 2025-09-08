@@ -1,0 +1,76 @@
+.full-viewport-img {
+  display: block;
+  width: 100vw;    /* Full viewport width */
+  height: 75vh;   /* Full viewport height */
+  object-fit: cover; /* Ensures the image covers the area without stretching */
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.equipment-list-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+// .equipment-list-container img{
+// width: 1600px;
+// background-repeat: no-repeat;
+// }
+.equipment-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.equipment-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  width: 320px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow .2s;
+}
+.equipment-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.16);
+}
+.equipment-card img {
+  width: 240px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+.equipment-info h2 {
+  font-size: 1.3rem;
+  margin: 0 0 8px 0;
+}
+.equipment-info p {
+  font-size: 1rem;
+  margin: 0 0 12px 0;
+  color: #555;
+}
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.price {
+  font-weight: bold;
+  color: #3a8c3a;
+  font-size: 1.1rem;
+}
+.details-btn {
+  background: #007bff;
+  color: #fff;
+  padding: 7px 15px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background .2s;
+}
+.details-btn:hover {
+  background: #0056b3;
+}
